@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>마음지음 심리상담센터</title>
   <meta name="description" content="알아차림과 관계성, 마음을 잇는 심리상담. 대면·비대면 온라인 1:1 개인 심리상담과 심리독서모임, 마음지음북스. 사전 예약제 운영. 마음지음 심리상담센터." />
-  <meta name="theme-color" content="#143329" />
+  <meta name="theme-color" content="#69C5B6" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="마음지음 심리상담센터" />
   <meta property="og:description" content="알아차림과 관계성, 마음을 잇는 심리상담. 대면·비대면 온라인 1:1 개인 심리상담과 심리독서모임, 마음지음북스." />
@@ -28,6 +28,15 @@
       --forest-2: #1B4033;
       --forest-3: #2E6B56;
       --forest-soft: #EAF2ED;
+      --mint: #69C5B6;
+      --mint-light: #74CBBC;
+      --on-mint: #143329;
+      --on-mint-2: #1B4237;
+      --on-mint-3: #1E4539;
+      --pink-block: #FADBE6;
+      --pink-btn: #FAD6E3;
+      --pink-btn-2: #F5C4D6;
+      --focus: #143329;
       --cream: #FAF6EE;
       --cream-2: #F4EEE1;
       --white: #FFFFFF;
@@ -91,15 +100,15 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(20, 51, 41, 0.94);
+      background: rgba(105, 197, 182, 0.96);
       -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.42);
       transition: box-shadow 0.2s ease, background 0.2s ease;
     }
     .site-header.scrolled {
-      background: rgba(20, 51, 41, 0.98);
-      box-shadow: 0 8px 28px rgba(10, 28, 22, 0.28);
+      background: rgba(105, 197, 182, 0.99);
+      box-shadow: 0 8px 28px rgba(20, 64, 57, 0.18);
     }
     .header-inner {
       display: flex;
@@ -120,13 +129,13 @@
       height: 38px;
       border-radius: 10px;
       flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+      box-shadow: 0 2px 8px rgba(20, 64, 57, 0.18);
     }
     .brand-name {
       font-size: 1.04rem;
       font-weight: 700;
       letter-spacing: -0.025em;
-      color: #F8F5ED;
+      color: var(--on-mint);
       white-space: nowrap;
     }
     .nav {
@@ -136,8 +145,8 @@
     }
     .nav a {
       font-size: 0.95rem;
-      font-weight: 500;
-      color: rgba(240, 246, 242, 0.9);
+      font-weight: 600;
+      color: var(--on-mint-2);
       letter-spacing: -0.01em;
       white-space: nowrap;
       padding: 6px 0;
@@ -149,12 +158,12 @@
       position: absolute;
       left: 0; right: 0; bottom: 0;
       height: 1.5px;
-      background: var(--pink);
+      background: var(--on-mint);
       transform: scaleX(0);
       transform-origin: left;
       transition: transform 0.22s ease;
     }
-    .nav a:hover { color: var(--pink); }
+    .nav a:hover { color: #0E2F28; }
     .nav a:hover::after { transform: scaleX(1); }
 
     .menu-toggle {
@@ -163,17 +172,17 @@
       height: 42px;
       border: 0;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.45);
       cursor: pointer;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
     }
-    .menu-toggle:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+    .menu-toggle:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
     .menu-bars { display: inline-flex; flex-direction: column; gap: 5px; width: 20px; }
     .menu-bars span {
       display: block; height: 1.8px; width: 100%;
-      background: #F4F1E9; border-radius: 2px;
+      background: var(--on-mint); border-radius: 2px;
       transition: transform 0.22s ease, opacity 0.22s ease;
     }
     body.menu-open .menu-bars span:nth-child(1) { transform: translateY(6.8px) rotate(45deg); }
@@ -197,39 +206,35 @@
       transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
       white-space: nowrap;
     }
-    .btn:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+    .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
     .btn-pink {
-      background: var(--pink);
-      color: var(--pink-ink);
-      box-shadow: 0 8px 22px rgba(233, 168, 181, 0.22);
+      background: var(--pink-btn);
+      color: var(--on-mint);
+      box-shadow: 0 8px 22px rgba(20, 64, 57, 0.16);
     }
     .btn-pink:hover {
-      background: var(--pink-strong);
+      background: var(--pink-btn-2);
       transform: translateY(-1px);
-      box-shadow: 0 10px 26px rgba(233, 168, 181, 0.32);
+      box-shadow: 0 10px 26px rgba(20, 64, 57, 0.22);
     }
     .btn-outline-light {
-      background: rgba(255, 255, 255, 0.02);
-      border-color: rgba(255, 255, 255, 0.55);
-      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.45);
+      border-color: var(--on-mint);
+      color: var(--on-mint);
     }
     .btn-outline-light:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.72);
+      border-color: var(--on-mint);
+      color: #0E2F28;
     }
     .btn-lg { padding: 17px 34px; font-size: 1.02rem; }
 
     /* ---------- Hero ---------- */
     .hero {
       position: relative;
-      background-color: var(--forest);
-      background-image:
-        linear-gradient(90deg, rgba(20, 51, 41, 0.97) 0%, rgba(20, 51, 41, 0.93) 28%, rgba(20, 51, 41, 0.68) 56%, rgba(20, 51, 41, 0.30) 100%),
-        url("hero-bg.png");
-      background-size: cover;
-      background-position: center right;
-      background-repeat: no-repeat;
-      color: #FFFFFF;
+      background-color: var(--mint);
+      background-image: linear-gradient(135deg, #74CBBC 0%, #69C5B6 100%);
+      color: var(--on-mint);
       padding: 104px 0 172px;
     }
     .hero-content { max-width: 640px; }
@@ -237,7 +242,7 @@
       font-size: 0.92rem;
       font-weight: 600;
       letter-spacing: 0.01em;
-      color: #B9CEC3;
+      color: var(--on-mint-2);
     }
     .hero h1 {
       margin: 18px 0 24px;
@@ -245,26 +250,29 @@
       font-weight: 800;
       line-height: 1.27;
       letter-spacing: -0.04em;
-      color: #FBF9F3;
-      text-shadow: 0 2px 24px rgba(10, 28, 22, 0.25);
+      color: var(--on-mint);
+      text-shadow: none;
     }
     .hero h1 .hl {
-      background: linear-gradient(180deg, transparent 58%, rgba(233, 168, 181, 0.42) 58%, rgba(233, 168, 181, 0.42) 93%, transparent 93%);
-      padding: 0 4px;
-      margin: 0 -4px;
-      border-radius: 4px;
+      display: inline-block;
+      background: var(--pink-block);
+      color: var(--on-mint);
+      padding: 0 12px 4px;
+      margin: 0 -12px;
+      border-radius: 12px;
+      line-height: 1.18;
     }
     .hero-sub {
       font-size: clamp(1rem, 1.55vw, 1.14rem);
       line-height: 1.8;
-      color: rgba(235, 243, 238, 0.88);
+      color: var(--on-mint-2);
       font-weight: 400;
     }
     .hero-keywords {
       margin-top: 18px;
       font-size: 0.9rem;
       font-weight: 600;
-      color: #D9E5DE;
+      color: var(--on-mint);
       letter-spacing: -0.01em;
     }
     .hero-actions {
@@ -277,7 +285,7 @@
       margin-top: 34px;
       font-size: 0.85rem;
       line-height: 1.65;
-      color: rgba(201, 218, 210, 0.78);
+      color: var(--on-mint-3);
     }
 
     /* ---------- Summary cards ---------- */
@@ -685,9 +693,9 @@
     }
     .cta-banner {
       margin-top: 28px;
-      background: var(--forest);
-      background-image: linear-gradient(120deg, #143329 0%, #1B4033 62%, #24513F 100%);
-      color: #FFFFFF;
+      background: var(--mint);
+      background-image: linear-gradient(120deg, #74CBBC 0%, #69C5B6 100%);
+      color: var(--on-mint);
       border-radius: 20px;
       padding: 36px 40px;
       display: flex;
@@ -695,19 +703,19 @@
       justify-content: space-between;
       gap: 24px;
       flex-wrap: wrap;
-      box-shadow: 0 16px 36px rgba(20, 51, 41, 0.16);
+      box-shadow: 0 16px 36px rgba(20, 64, 57, 0.16);
     }
     .cta-banner h3 {
       font-size: 1.3rem;
       font-weight: 800;
       letter-spacing: -0.03em;
-      color: #FBF9F3;
+      color: var(--on-mint);
       margin-bottom: 6px;
     }
     .cta-banner p {
       font-size: 0.92rem;
       line-height: 1.7;
-      color: rgba(212, 227, 219, 0.85);
+      color: var(--on-mint-2);
     }
 
     /* ---------- Books ---------- */
@@ -789,8 +797,9 @@
 
     /* ---------- Footer ---------- */
     .site-footer {
-      background: var(--forest);
-      color: #DCE7E1;
+      background: var(--mint);
+      background-image: linear-gradient(180deg, #6FC8BA 0%, #69C5B6 50%, #5FBDAE 100%);
+      color: var(--on-mint-2);
       padding: 64px 0 28px;
     }
     .footer-grid {
@@ -798,7 +807,7 @@
       grid-template-columns: 1.45fr 1fr 1fr;
       gap: 40px;
       padding-bottom: 42px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
     }
     .footer-brand-top {
       display: flex;
@@ -810,29 +819,30 @@
       height: 44px;
       border-radius: 11px;
       flex-shrink: 0;
+      box-shadow: 0 2px 10px rgba(20, 64, 57, 0.18);
     }
     .footer-name {
       font-size: 1.06rem;
       font-weight: 800;
       letter-spacing: -0.025em;
-      color: #F8F5ED;
+      color: var(--on-mint);
     }
     .footer-sub {
       font-size: 0.8rem;
-      color: #A8BFB3;
+      color: var(--on-mint-2);
       margin-top: 2px;
     }
     .footer-desc {
       margin-top: 16px;
       font-size: 0.88rem;
       line-height: 1.8;
-      color: #B7CBC0;
+      color: var(--on-mint-2);
     }
     .footer-title {
       font-size: 0.78rem;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.1em;
-      color: var(--pink);
+      color: var(--on-mint);
       margin-bottom: 16px;
     }
     .footer-col ul { display: flex; flex-direction: column; gap: 11px; }
@@ -842,16 +852,23 @@
       align-items: baseline;
       gap: 6px;
       font-size: 0.92rem;
-      color: #E6EFEA;
+      font-weight: 600;
+      color: var(--on-mint);
       transition: color 0.18s ease;
     }
-    .footer-col a span { color: #9DB5A9; font-size: 0.82rem; }
-    .footer-col a:hover { color: var(--pink); }
+    .footer-col a span { color: var(--on-mint-3); font-size: 0.82rem; font-weight: 500; }
+    .footer-col a:hover {
+      color: #071C18;
+      text-decoration: underline;
+      text-decoration-color: var(--on-mint);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
     .footer-note {
       margin-top: 14px;
       font-size: 0.8rem;
       line-height: 1.65;
-      color: #93ACA0;
+      color: var(--on-mint-3);
     }
     .footer-bottom {
       padding-top: 22px;
@@ -860,7 +877,7 @@
       flex-wrap: wrap;
       gap: 8px;
       font-size: 0.78rem;
-      color: #86A094;
+      color: var(--on-mint-3);
     }
 
     /* ---------- Responsive ---------- */
@@ -883,18 +900,18 @@
         flex-direction: column;
         align-items: stretch;
         gap: 0;
-        background: #143329;
-        border-top: 1px solid rgba(255, 255, 255, 0.1);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        background: var(--mint);
+        border-top: 1px solid rgba(20, 51, 41, 0.14);
+        border-bottom: 1px solid rgba(20, 51, 41, 0.14);
         padding: 8px 24px 14px;
-        box-shadow: 0 22px 40px rgba(10, 28, 22, 0.35);
+        box-shadow: 0 22px 40px rgba(20, 64, 57, 0.22);
         display: none;
       }
       body.menu-open .nav { display: flex; }
       .nav a {
         font-size: 1rem;
         padding: 14px 2px;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: 1px solid rgba(20, 51, 41, 0.14);
       }
       .nav a:last-child { border-bottom: 0; }
       .nav a::after { display: none; }
@@ -906,10 +923,6 @@
       .section { padding: 72px 0; }
       .section-head { margin-bottom: 30px; }
       .hero {
-        background-image:
-          linear-gradient(180deg, rgba(20, 51, 41, 0.95) 0%, rgba(20, 51, 41, 0.86) 52%, rgba(20, 51, 41, 0.70) 100%),
-          url("hero-bg.png");
-        background-position: 68% center;
         padding: 66px 0 118px;
       }
       .hero-actions { gap: 10px; }
