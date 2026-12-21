@@ -232,7 +232,7 @@
       color: var(--on-mint);
       padding: 104px 0 172px;
     }
-    .hero-content { max-width: 640px; }
+    .hero-content { max-width: 800px; }
     .hero-label {
       font-size: 0.92rem;
       font-weight: 600;
@@ -947,8 +947,11 @@
       .hero-keywords { letter-spacing: 0; }
     }
 
+    @media (max-width: 520px) {
+      .hero h1 { font-size: clamp(1.2rem, 6.2vw, 2.1rem); }
+    }
+
     @media (max-width: 420px) {
-      .hero h1 { font-size: 1.92rem; }
       .hero-actions { flex-direction: column; align-items: stretch; }
       .hero-actions .btn { width: 100%; }
       .brand-logo { width: 34px; height: 34px; border-radius: 9px; }
@@ -989,7 +992,7 @@
       <div class="container">
         <div class="hero-content">
           <p class="hero-label">마음지음 심리상담센터 · 이지현(프리)</p>
-          <h1 id="hero-title">마음을 알아차리는 자리에서<br /><span class="hl">회복과 연결이 시작됩니다.</span></h1>
+          <h1 id="hero-title">지금 여기에서 내 마음을 알아차리고<br />나 자신과 타인과의 연결성을 통해<br /><span class="hl">회복과 변화가 시작됩니다</span></h1>
           <p class="hero-sub">
             불안과 번아웃, 관계의 피로 앞에서<br />
             흔들리는 마음을 심리학적 관점에서 함께 살펴봅니다.
