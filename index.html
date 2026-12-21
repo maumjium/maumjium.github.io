@@ -20,7 +20,7 @@
   <link rel="apple-touch-icon" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
     :root {
@@ -33,17 +33,13 @@
       --on-mint: #143329;
       --on-mint-2: #1B4237;
       --on-mint-3: #1E4539;
-      --pink-block: #FADBE6;
-      --pink-btn: #FAD6E3;
-      --pink-btn-2: #F5C4D6;
+      --hl-bg: #FFFFFF;
+      --btn-bg: #FFFFFF;
+      --btn-bg-hover: #E8F6F2;
       --focus: #143329;
       --cream: #FAF6EE;
       --cream-2: #F4EEE1;
       --white: #FFFFFF;
-      --pink: #E9A8B5;
-      --pink-strong: #E59EAD;
-      --pink-deep: #C4808F;
-      --pink-ink: #2C1D22;
       --ink: #1E2421;
       --muted: #5C6660;
       --line: #E7E0D2;
@@ -51,7 +47,8 @@
       --shadow: 0 10px 30px rgba(20, 51, 41, 0.07);
       --radius: 18px;
       --header-h: 68px;
-      --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+      --font-sans: "Gowun Dodum", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif;
+      --font-serif: "Gowun Batang", "Nanum Myeongjo", "Noto Serif KR", AppleMyungjo, Georgia, serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -75,6 +72,11 @@
       word-break: keep-all;
       overflow-wrap: break-word;
       padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    h1, h2, h3,
+    .brand-name, .about-name, .info-main, .footer-name {
+      font-family: var(--font-serif);
     }
 
     a { color: inherit; text-decoration: none; }
@@ -134,7 +136,7 @@
     .brand-name {
       font-size: 1.04rem;
       font-weight: 700;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.01em;
       color: var(--on-mint);
       white-space: nowrap;
     }
@@ -207,13 +209,13 @@
       white-space: nowrap;
     }
     .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
-    .btn-pink {
-      background: var(--pink-btn);
+    .btn-primary {
+      background: var(--btn-bg);
       color: var(--on-mint);
       box-shadow: 0 8px 22px rgba(20, 64, 57, 0.16);
     }
-    .btn-pink:hover {
-      background: var(--pink-btn-2);
+    .btn-primary:hover {
+      background: var(--btn-bg-hover);
       transform: translateY(-1px);
       box-shadow: 0 10px 26px rgba(20, 64, 57, 0.22);
     }
@@ -247,20 +249,21 @@
     .hero h1 {
       margin: 18px 0 24px;
       font-size: clamp(2.05rem, 4.6vw, 3.5rem);
-      font-weight: 800;
-      line-height: 1.27;
-      letter-spacing: -0.04em;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
       color: var(--on-mint);
       text-shadow: none;
     }
     .hero h1 .hl {
       display: inline-block;
-      background: var(--pink-block);
+      background: var(--hl-bg);
       color: var(--on-mint);
       padding: 0 12px 4px;
       margin: 0 -12px;
       border-radius: 12px;
       line-height: 1.18;
+      box-shadow: 0 8px 20px rgba(20, 51, 41, 0.12);
     }
     .hero-sub {
       font-size: clamp(1rem, 1.55vw, 1.14rem);
@@ -313,13 +316,13 @@
       width: 26px;
       height: 2px;
       border-radius: 2px;
-      background: var(--pink);
+      background: var(--mint);
       margin-bottom: 18px;
     }
     .summary-card h2 {
       font-size: 1.08rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--ink);
       margin-bottom: 8px;
       line-height: 1.4;
@@ -354,15 +357,15 @@
       width: 22px;
       height: 2px;
       border-radius: 2px;
-      background: var(--pink);
+      background: var(--mint);
       flex-shrink: 0;
     }
     .section-title {
       margin-top: 14px;
       font-size: clamp(1.65rem, 3.1vw, 2.3rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.32;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.36;
       color: var(--ink);
     }
     .section-lead {
@@ -390,13 +393,13 @@
       font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.06em;
-      color: var(--pink-deep);
+      color: var(--forest-3);
       margin-bottom: 10px;
     }
     .pillar-card h3 {
       font-size: 1.32rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       line-height: 1.4;
       color: var(--ink);
       margin-bottom: 12px;
@@ -416,7 +419,7 @@
       color: var(--forest-3);
       transition: color 0.18s ease, gap 0.18s ease;
     }
-    .text-link:hover { color: var(--pink-deep); gap: 10px; }
+    .text-link:hover { color: var(--focus); gap: 10px; }
 
     /* ---------- Fields ---------- */
     .field-card { padding: 34px 30px; }
@@ -425,13 +428,13 @@
       font-size: 0.95rem;
       font-weight: 800;
       letter-spacing: 0.08em;
-      color: var(--pink-deep);
+      color: var(--forest-3);
       margin-bottom: 14px;
     }
     .field-card h3 {
       font-size: 1.16rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       line-height: 1.45;
       color: var(--ink);
       margin-bottom: 12px;
@@ -460,8 +463,8 @@
     }
     .about-name {
       font-size: 1.55rem;
-      font-weight: 800;
-      letter-spacing: -0.04em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--ink);
       line-height: 1.3;
     }
@@ -532,7 +535,7 @@
       transition: color 0.18s ease;
     }
     .acc-btn:hover { color: var(--forest-3); }
-    .acc-btn:focus-visible { outline: 2px solid var(--pink); outline-offset: -2px; }
+    .acc-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
     .acc-icon {
       position: relative;
       width: 24px;
@@ -555,8 +558,8 @@
     }
     .acc-icon::before { width: 10px; height: 1.6px; }
     .acc-icon::after { width: 1.6px; height: 10px; }
-    .acc-item.open .acc-icon { background: var(--pink); border-color: var(--pink); }
-    .acc-item.open .acc-icon::before { background: var(--pink-ink); }
+    .acc-item.open .acc-icon { background: var(--forest-3); border-color: var(--forest-3); }
+    .acc-item.open .acc-icon::before { background: var(--white); }
     .acc-item.open .acc-icon::after { transform: translate(-50%, -50%) scaleY(0); }
     .acc-panel {
       max-height: 0;
@@ -596,14 +599,14 @@
       width: 5px;
       height: 5px;
       border-radius: 50%;
-      background: var(--pink);
+      background: var(--mint);
     }
 
     /* ---------- Guide ---------- */
     .guide-topics h3 {
       font-size: 1.12rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--ink);
       margin-bottom: 20px;
     }
@@ -642,13 +645,13 @@
       font-size: 0.84rem;
       font-weight: 700;
       letter-spacing: 0.04em;
-      color: var(--pink-deep);
+      color: var(--forest-3);
       margin-bottom: 10px;
     }
     .info-main {
       font-size: 1.2rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       line-height: 1.45;
       color: var(--ink);
       margin-bottom: 8px;
@@ -681,8 +684,8 @@
     }
     .step h3 {
       font-size: 1.1rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--ink);
       margin-bottom: 10px;
     }
@@ -707,8 +710,8 @@
     }
     .cta-banner h3 {
       font-size: 1.3rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       color: var(--on-mint);
       margin-bottom: 6px;
     }
@@ -728,8 +731,8 @@
     .book-card.wide { grid-column: 1 / -1; }
     .book-card h3 {
       font-size: 1.34rem;
-      font-weight: 800;
-      letter-spacing: -0.035em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
       line-height: 1.4;
       color: var(--ink);
       margin-bottom: 12px;
@@ -759,7 +762,7 @@
       font-size: 0.8rem;
       font-weight: 800;
       letter-spacing: 0.06em;
-      color: var(--pink-deep);
+      color: var(--forest-3);
       flex-shrink: 0;
     }
     .hint {
@@ -790,7 +793,7 @@
     .faq-item .acc-btn { padding: 22px 26px; font-size: 1.02rem; }
     .faq-item .acc-content { padding: 2px 26px 24px; }
     .faq-q-mark {
-      color: var(--pink-deep);
+      color: var(--forest-3);
       font-weight: 800;
       margin-right: 8px;
     }
@@ -823,8 +826,8 @@
     }
     .footer-name {
       font-size: 1.06rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
+      font-weight: 700;
+      letter-spacing: -0.01em;
       color: var(--on-mint);
     }
     .footer-sub {
@@ -840,7 +843,7 @@
     }
     .footer-title {
       font-size: 0.78rem;
-      font-weight: 800;
+      font-weight: 700;
       letter-spacing: 0.1em;
       color: var(--on-mint);
       margin-bottom: 16px;
@@ -946,7 +949,7 @@
     }
 
     @media (max-width: 420px) {
-      .hero h1 { font-size: 1.92rem; letter-spacing: -0.035em; }
+      .hero h1 { font-size: 1.92rem; letter-spacing: -0.02em; }
       .hero-actions { flex-direction: column; align-items: stretch; }
       .hero-actions .btn { width: 100%; }
       .brand-logo { width: 34px; height: 34px; border-radius: 9px; }
@@ -994,7 +997,7 @@
           </p>
           <p class="hero-keywords">자기이해 · 감정과 마음 · 관계와 소통 · 일과 번아웃 · 삶의 전환</p>
           <div class="hero-actions">
-            <a class="btn btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener noreferrer">개인상담 신청하기</a>
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener noreferrer">개인상담 신청하기</a>
             <a class="btn btn-outline-light" href="#guide">상담 안내 보기</a>
           </div>
           <p class="hero-note">상담을 받아야 할 정도인지 잘 모르겠어도 괜찮습니다. 마음이 향하는 곳부터 천천히 살펴보세요.</p>
@@ -1207,7 +1210,7 @@
             <h3>상담을 시작하고 싶다면</h3>
             <p>구글 신청서를 작성해 주시면 확인 후 일정을 조율하여 연락드립니다.</p>
           </div>
-          <a class="btn btn-pink btn-lg" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener noreferrer">구글 신청서 작성하기 <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-primary btn-lg" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener noreferrer">구글 신청서 작성하기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
