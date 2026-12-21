@@ -25,8 +25,8 @@
   <style>
     :root {
       --mint: #69C5B6;
-      --mint-2: #58B8A8;
-      --mint-3: #4BA698;
+      --mint-2: #7ED2C4;
+      --mint-3: #8FDCD0;
       --mint-deep: #3C8C7F;
       --mint-ink: #1F6F63;
       --mint-soft: #E4F4F0;
@@ -37,11 +37,12 @@
       --cream: #FAF6EE;
       --cream-2: #F4EEE1;
       --white: #FFFFFF;
-      --pink: #E9A8B5;
-      --pink-btn: #F6CEDB;
-      --pink-btn-2: #F2B8C6;
-      --pink-deep: #C4808F;
-      --pink-ink: #1C2B28;
+      --pink: #F2B8CD;
+      --pink-btn: #FAD6E3;
+      --pink-btn-2: #F5C4D6;
+      --pink-hl: #FDE6EE;
+      --pink-deep: #C76B8B;
+      --pink-ink: #143329;
       --ink: #1E2421;
       --muted: #5C6660;
       --line: #E7E0D2;
@@ -98,14 +99,14 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(105, 197, 182, 0.96);
+      background: linear-gradient(180deg, #7ED2C4 0%, #69C5B6 100%);
       -webkit-backdrop-filter: blur(12px);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.38);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.42);
       transition: box-shadow 0.2s ease, background 0.2s ease;
     }
     .site-header.scrolled {
-      background: rgba(102, 193, 178, 0.98);
+      background: linear-gradient(180deg, rgba(126, 210, 196, 0.98) 0%, rgba(105, 197, 182, 0.98) 100%);
       box-shadow: 0 8px 28px rgba(20, 64, 57, 0.18);
     }
     .header-inner {
@@ -206,24 +207,25 @@
     }
     .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
     .btn-pink {
-      background: var(--pink-btn);
+      background: linear-gradient(180deg, #FCE4EC 0%, var(--pink-btn) 100%);
       color: var(--pink-ink);
-      box-shadow: 0 8px 22px rgba(20, 64, 57, 0.18);
+      border-color: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 8px 22px rgba(20, 64, 57, 0.16);
     }
     .btn-pink:hover {
       background: var(--pink-btn-2);
       transform: translateY(-1px);
-      box-shadow: 0 10px 26px rgba(20, 64, 57, 0.24);
+      box-shadow: 0 10px 26px rgba(20, 64, 57, 0.22);
     }
     .btn-outline-light {
-      background: rgba(255, 255, 255, 0.04);
-      border-color: rgba(255, 255, 255, 0.88);
-      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.45);
+      border-color: var(--on-mint);
+      color: var(--on-mint);
     }
     .btn-outline-light:hover {
       background: #FFFFFF;
-      border-color: #FFFFFF;
-      color: var(--on-mint);
+      border-color: var(--on-mint-strong);
+      color: var(--on-mint-strong);
     }
     .btn-lg { padding: 17px 34px; font-size: 1.02rem; }
 
@@ -232,12 +234,13 @@
       position: relative;
       background-color: var(--mint-3);
       background-image:
-        linear-gradient(90deg, rgba(38, 110, 100, 0.97) 0%, rgba(46, 126, 115, 0.96) 30%, rgba(50, 131, 120, 0.95) 50%, rgba(58, 140, 128, 0.93) 60%, rgba(78, 170, 156, 0.60) 70%, rgba(105, 197, 182, 0.30) 100%),
+        linear-gradient(180deg, rgba(105, 197, 182, 0.98) 0px, rgba(105, 197, 182, 0) 150px),
+        linear-gradient(90deg, rgba(105, 197, 182, 0.90) 0%, rgba(126, 210, 196, 0.89) 30%, rgba(148, 219, 207, 0.88) 55%, rgba(158, 223, 213, 0.72) 76%, rgba(165, 226, 216, 0.55) 100%),
         url("hero-bg.png");
       background-size: cover;
       background-position: center right;
       background-repeat: no-repeat;
-      color: #FFFFFF;
+      color: var(--on-mint);
       padding: 104px 0 172px;
     }
     .hero-content { max-width: 640px; }
@@ -245,7 +248,7 @@
       font-size: 0.92rem;
       font-weight: 600;
       letter-spacing: 0.01em;
-      color: #EAF8F5;
+      color: #1B4237;
     }
     .hero h1 {
       margin: 18px 0 24px;
@@ -253,13 +256,13 @@
       font-weight: 800;
       line-height: 1.27;
       letter-spacing: -0.04em;
-      color: #FFFFFF;
-      text-shadow: 0 2px 22px rgba(15, 62, 55, 0.28);
+      color: var(--on-mint);
+      text-shadow: none;
     }
     .hero h1 .hl {
       display: inline-block;
       color: var(--pink-ink);
-      background: var(--pink-btn);
+      background: var(--pink-hl);
       padding: 0 12px 3px;
       margin: 0 -12px;
       border-radius: 10px;
@@ -269,15 +272,15 @@
     .hero-sub {
       font-size: clamp(1rem, 1.55vw, 1.14rem);
       line-height: 1.8;
-      color: rgba(255, 255, 255, 0.95);
+      color: #1B4237;
       font-weight: 400;
-      text-shadow: 0 1px 12px rgba(15, 62, 55, 0.22);
+      text-shadow: none;
     }
     .hero-keywords {
       margin-top: 18px;
       font-size: 0.9rem;
       font-weight: 600;
-      color: #F3FBF9;
+      color: #1B4237;
       letter-spacing: -0.01em;
     }
     .hero-actions {
@@ -290,7 +293,7 @@
       margin-top: 34px;
       font-size: 0.85rem;
       line-height: 1.65;
-      color: #F0FAF7;
+      color: #1B4237;
     }
 
     /* ---------- Summary cards ---------- */
@@ -699,7 +702,7 @@
     .cta-banner {
       margin-top: 28px;
       background: var(--mint);
-      background-image: linear-gradient(120deg, #69C5B6 0%, #5FC0B0 55%, #58B8A8 100%);
+      background-image: linear-gradient(120deg, #7ED2C4 0%, #6FC9BA 55%, #69C5B6 100%);
       color: var(--on-mint);
       border-radius: 20px;
       padding: 36px 40px;
@@ -708,7 +711,7 @@
       justify-content: space-between;
       gap: 24px;
       flex-wrap: wrap;
-      box-shadow: 0 16px 36px rgba(20, 96, 86, 0.18);
+      box-shadow: 0 16px 36px rgba(20, 96, 86, 0.16);
     }
     .cta-banner h3 {
       font-size: 1.3rem;
@@ -803,7 +806,7 @@
     /* ---------- Footer ---------- */
     .site-footer {
       background: var(--mint);
-      background-image: linear-gradient(180deg, #69C5B6 0%, #64BFB0 58%, #58B8A8 100%);
+      background-image: linear-gradient(180deg, #7ED2C4 0%, #74CDBE 50%, #69C5B6 100%);
       color: var(--on-mint-soft);
       padding: 64px 0 28px;
     }
@@ -929,7 +932,8 @@
       .section-head { margin-bottom: 30px; }
       .hero {
         background-image:
-          linear-gradient(180deg, rgba(38, 110, 100, 0.96) 0%, rgba(42, 117, 107, 0.95) 42%, rgba(44, 121, 111, 0.94) 70%, rgba(44, 122, 111, 0.95) 100%),
+          linear-gradient(180deg, rgba(105, 197, 182, 0.98) 0px, rgba(105, 197, 182, 0) 96px),
+          linear-gradient(180deg, rgba(105, 197, 182, 0.90) 0%, rgba(126, 210, 196, 0.90) 40%, rgba(148, 219, 207, 0.88) 72%, rgba(165, 226, 216, 0.80) 100%),
           url("hero-bg.png");
         background-position: 68% center;
         padding: 66px 0 118px;
