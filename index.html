@@ -329,12 +329,11 @@
   footer a:hover{color:var(--accent)}
 
   /* ---------- philosophy ---------- */
-  .philo-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:0 48px; margin-top:16px}
+  .philo-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:0 48px; margin-top:16px}
   .philo{padding:34px 0; border-top:1px solid var(--line)}
   .philo h3{font-size:20px; font-weight:800; letter-spacing:-.01em; margin:0 0 12px; display:flex; align-items:center; gap:10px}
   .philo h3::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--accent); flex:none}
   .philo p{color:var(--ink-soft); margin:0}
-  @media (max-width:900px){ .philo-grid{grid-template-columns:1fr 1fr} }
   @media (max-width:640px){ .philo-grid{grid-template-columns:1fr} }
 
 </style>
