@@ -193,16 +193,16 @@
   @media (max-width:760px){ .expanding-grid{grid-template-columns:1fr} }
 
   /* profile */
-  .profile-layout{display:grid; grid-template-columns:minmax(250px,300px) 1fr; gap:clamp(36px,5vw,64px); align-items:center}
+  .profile-layout{display:grid; grid-template-columns:150px 1fr; gap:clamp(24px,3vw,40px); align-items:center}
   .profile-photo{margin:0}
-  .profile-photo img{width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center; background:#f9f6e9; border-radius:20px; border:1.5px solid var(--line); box-shadow:14px 14px 0 var(--pine-soft)}
-  .profile-photo figcaption{margin-top:22px; color:var(--muted); font-size:.95rem; font-weight:600}
+  .profile-photo img{width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center; background:#f9f6e9; border-radius:16px; border:1.5px solid var(--line); box-shadow:7px 7px 0 var(--pine-soft)}
+  .profile-photo figcaption{margin-top:14px; color:var(--muted); font-size:.84rem; font-weight:600; line-height:1.55}
   .profile-photo figcaption b{color:var(--ink); font-weight:800}
   .profile-body{font-size:1.06rem}
   @media (max-width:820px){
-    .profile-layout{grid-template-columns:1fr; gap:30px}
-    .profile-photo{width:min(300px,80%); margin-inline:auto}
-    .profile-photo figcaption{text-align:center}
+    .profile-layout{grid-template-columns:1fr; gap:26px}
+    .profile-photo{width:100%; max-width:140px; margin:0 auto}
+    .profile-photo figcaption{text-align:center; font-size:.82rem}
     .profile-body{padding-top:0}
   }
   .profile-body p{margin:0 0 18px}
@@ -388,8 +388,8 @@
     .axis h3{font-size:1.3rem; line-height:1.45}
     .axis p{line-height:1.78}
     .expanding{margin-top:36px}
-    .profile-photo{width:min(280px, 84%)}
-    .profile-photo img{box-shadow:10px 10px 0 var(--pine-soft); border-radius:18px}
+    .profile-photo{width:100%; max-width:140px; margin:0 auto}
+    .profile-photo img{box-shadow:5px 5px 0 var(--pine-soft); border-radius:14px}
     .profile-body{font-size:1.02rem}
     .profile-body .profile-lead{font-size:1.08rem; line-height:1.82; margin-bottom:22px}
     .history-summary-text small{font-size:.88rem}
@@ -444,9 +444,9 @@
 
   /* ---------- 마음지음 커뮤니티 (maumjium) ---------- */
   #reading{scroll-margin-top:64px}
-  .reading-grid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+  .reading-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   .reading-grid .expanding-item{background:var(--paper)}
-  @media (max-width:760px){ .reading-grid{grid-template-columns:1fr} }
+  @media (max-width:860px){ .reading-grid{grid-template-columns:1fr} }
   @media (max-width:640px){ #reading{scroll-margin-top:58px} }
 
   /* ---------- counselor quote / keys (maumjium) ---------- */
@@ -594,6 +594,10 @@
         <p>책과 글, 이야기로 마음을 함께 나누는 공간입니다. 일정은 정해지는 대로 안내드립니다.</p>
       </div>
       <div class="reading-grid">
+        <article class="expanding-item">
+          <h4>심리독서모임</h4>
+          <p>김정규 교수님 저서로 한 달에 한 번, 함께 읽고 이야기를 나눕니다. 세부 일정은 정해지는 대로 안내드립니다.</p>
+        </article>
         <article class="expanding-item">
           <h4>책으로 만나는 마음</h4>
           <p>그림책 《가만히 곁에》가 전자책 출간을 앞두고 있습니다. 반려견 뭉치가 전하는 위로와 공감 스토리입니다.</p>
