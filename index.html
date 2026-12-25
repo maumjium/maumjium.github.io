@@ -461,6 +461,16 @@
   .profile-quote{background:var(--pine-soft); border-radius:16px; padding:18px 22px; margin:0 0 18px; font-family:var(--serif); font-size:1.08rem; line-height:1.8; color:var(--ink)}
   .profile-line span{color:var(--sage); font-weight:400; margin:0 .5em}
   @media (max-width:640px){ .profile-quote{padding:16px 18px; font-size:1.02rem} }
+
+  /* ---------- 상담 안내 아치 의자 그림 (2026-12-25) ---------- */
+  .counsel-arch{margin:28px auto 34px; max-width:520px; text-align:center}
+  .counsel-arch img{display:block; width:100%; height:auto; border-radius:18px; box-shadow:0 10px 26px rgba(18,63,55,.08)}
+  .counsel-arch figcaption{margin-top:14px; font-size:.88rem; color:var(--muted); letter-spacing:-.02em}
+  @media (max-width:640px){
+    .counsel-arch{margin:22px auto 28px}
+    .counsel-arch img{border-radius:16px}
+    .counsel-arch figcaption{margin-top:12px; font-size:.84rem}
+  }
 </style>
 </head>
 <body>
@@ -637,6 +647,10 @@
         <span class="sec-label">개인상담 · 상담 안내</span>
         <h2>이런 고민으로 <br class="d-br" />상담을 시작할 수 있습니다</h2>
       </div>
+      <figure class="counsel-arch">
+        <img src="counseling-arch.webp" alt="아치 안에 의자 두 개와 작은 테이블이 놓인 그림" width="741" height="557" loading="lazy" />
+        <figcaption>서두르지 않고, 있는 그대로의 마음을 만나는 자리</figcaption>
+      </figure>
       <article class="topics">
         <p class="topics-intro">아래 주제 가운데 지금의 나와 가까운 것이 있다면, 그 지점에서 상담을 시작할 수 있습니다. 상담에서는 이 주제들이 서로 어떻게 이어져 있는지도 함께 살펴봅니다.</p>
         <div class="topic-groups">
