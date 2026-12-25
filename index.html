@@ -327,6 +327,16 @@
     padding:10px 0; display:inline-flex; min-height:40px; align-items:center;
   }
   footer a:hover{color:var(--accent)}
+
+  /* ---------- philosophy ---------- */
+  .philo-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:0 48px; margin-top:16px}
+  .philo{padding:34px 0; border-top:1px solid var(--line)}
+  .philo h3{font-size:20px; font-weight:800; letter-spacing:-.01em; margin:0 0 12px; display:flex; align-items:center; gap:10px}
+  .philo h3::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--accent); flex:none}
+  .philo p{color:var(--ink-soft); margin:0}
+  @media (max-width:900px){ .philo-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:640px){ .philo-grid{grid-template-columns:1fr} }
+
 </style>
 </head>
 <body>
@@ -408,6 +418,36 @@
           <h3>글과 콘텐츠</h3>
           <p>그림책 《가만히 곁에》를 준비하고 있습니다. 블로그 ‘프리의 심리학 서재’와 인스타그램 ‘마음지음 심리상담센터’(@jium.mind)에서도 마음을 나눕니다.</p>
           <div class="links"><a class="text-link" href="#contents">글·콘텐츠 보기 →</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- philosophy -->
+  <section class="section" id="philosophy">
+    <div class="wrap">
+      <p class="kicker">마음지음</p>
+      <h2>상담센터의 철학</h2>
+      <div class="philo-grid">
+        <div class="philo">
+          <h3>환대</h3>
+          <p>환대 있는 모습 그대로 수용받는 자리</p>
+        </div>
+        <div class="philo">
+          <h3>공감</h3>
+          <p>말로 다 하지 못한 마음까지 곁에서 함께 느껴 보는 일</p>
+        </div>
+        <div class="philo">
+          <h3>다양성</h3>
+          <p>사람마다 다른 결을 그대로 존중하는 것</p>
+        </div>
+        <div class="philo">
+          <h3>연결성</h3>
+          <p>혼자 안고 있던 마음이 다시 누군가와 이어지는 것</p>
+        </div>
+        <div class="philo">
+          <h3>창의성</h3>
+          <p>지금의 나를 새로운 시선으로 바라보고, 나만의 방식으로 살아가기</p>
         </div>
       </div>
     </div>
