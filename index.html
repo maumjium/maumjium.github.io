@@ -13,20 +13,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --pine:#17453a; --pine-deep:#0f342b; --pine-soft:#e4ede6;
-    --ivory:#f8f4ea; --paper:#fdfbf5; --ink:#1c3a32; --muted:#5a6f66;
-    --pink:#f0a8b5; --pink-deep:#c95f74; --sage:#9db8a6; --line:#c9d6cc;
+    --mint:#69c5b6; --mint-hi:#74cbbc; --mint-deep:#52b2a3;
+    --mint-ink:#123f37; --mint-ink-2:#17463f; --mint-ink-3:#1c4f47;
+    --pine:#1c5a50; --pine-deep:#2e6b56; --pine-soft:#dff1ec;
+    --ivory:#f2f9f7; --paper:#ffffff; --ink:#16332e; --muted:#506b65;
+    --pink:#e3ac76; --pink-deep:#cf9159; --sage:#8ac4b8; --line:#d2e6e0;
     --card:#ffffff;
     --sans:"Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     --serif:"Gowun Batang", serif;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --pine:#9fc6b2; --pine-deep:#0c2a22; --pine-soft:#17362d;
-      --ivory:#10241e; --paper:#0e201a; --ink:#e9f0e9; --muted:#a9bcb1;
-      --pink:#e79bab; --pink-deep:#f0a8b5; --sage:#7fa28d; --line:#2b4a3f;
-      --card:#143128;
-    }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -49,15 +43,15 @@
   /* header */
   header{
     position:sticky; top:0; z-index:50;
-    background:color-mix(in srgb, var(--pine-deep) 94%, transparent);
-    backdrop-filter:blur(10px); color:#f4efe2;
+    background:color-mix(in srgb, var(--mint) 94%, transparent);
+    backdrop-filter:blur(10px); color:var(--mint-ink);
   }
   .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:64px}
   .wordmark{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; font-size:1.12rem; letter-spacing:.02em; padding:8px 0}
   .wordmark .emblem{width:36px;height:36px;border-radius:50%;flex:none;display:block;background:#fdfbf5}
   .nav-links{display:flex; gap:4px; flex-wrap:wrap; justify-content:flex-end}
   .nav-links a{text-decoration:none; font-size:.95rem; font-weight:600; padding:10px 11px; border-radius:999px; opacity:.92}
-  .nav-links a:hover{background:rgba(244,239,226,.14); opacity:1}
+  .nav-links a:hover{background:rgba(255,255,255,.28); opacity:1}
   /* mobile menu: all five destinations stay visible in one sticky row
      under the wordmark, instead of hiding links to fit */
   .mobile-nav{display:none}
@@ -70,9 +64,9 @@
     .mobile-nav{
       display:grid; grid-template-columns:repeat(4, 1fr);
       position:sticky; top:0; z-index:49;
-      background:var(--pine-deep); color:#f4efe2;
-      border-top:1px solid rgba(244,239,226,.16);
-      box-shadow:0 6px 18px rgba(15,52,43,.18);
+      background:var(--mint-deep); color:var(--mint-ink);
+      border-top:1px solid rgba(18,63,55,.16);
+      box-shadow:0 6px 18px rgba(18,63,55,.16);
     }
     .mobile-nav a{
       display:flex; align-items:center; justify-content:center;
@@ -80,44 +74,43 @@
       text-decoration:none; font-size:.86rem; font-weight:700;
       letter-spacing:-.02em; white-space:nowrap; opacity:.94;
     }
-    .mobile-nav a:active{background:rgba(244,239,226,.16); opacity:1}
+    .mobile-nav a:active{background:rgba(255,255,255,.26); opacity:1}
   }
   @media (max-width:380px){
     .mobile-nav a{font-size:.79rem; letter-spacing:-.04em; min-height:48px}
   }
 
   /* hero */
-  .hero{position:relative; color:#f7f2e4; background:var(--pine-deep); overflow:hidden}
-  .hero-bg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:78% center; opacity:.48; filter:blur(2px) saturate(.92) contrast(1.04); transform:scale(1.05)}
-  .hero-shade{position:absolute; inset:0; background:linear-gradient(90deg, rgba(13,44,36,.97) 0%, rgba(13,44,36,.93) 44%, rgba(13,44,36,.6) 74%, rgba(13,44,36,.4) 100%)}
+  .hero{position:relative; color:var(--mint-ink); background:var(--mint); overflow:hidden}
+  .hero-bg{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:78% center; opacity:.42; filter:blur(2px) saturate(.85) contrast(1.02); transform:scale(1.05)}
+  .hero-shade{position:absolute; inset:0; background:linear-gradient(90deg, rgba(105,197,182,.97) 0%, rgba(105,197,182,.93) 44%, rgba(105,197,182,.66) 74%, rgba(105,197,182,.46) 100%)}
   .hero-inner{position:relative; padding:clamp(76px,11vw,132px) 0 clamp(72px,9vw,112px); max-width:700px}
-  .hero .who{font-weight:600; letter-spacing:.08em; font-size:.95rem; color:#cfe0d2; margin:0 0 24px}
+  .hero .who{font-weight:600; letter-spacing:.08em; font-size:.95rem; color:var(--mint-ink-2); margin:0 0 24px}
   .hero h1{font-size:clamp(2.05rem,5vw,2.9rem); line-height:1.36; letter-spacing:-.02em; font-weight:800; margin:0}
-  .hero h1 .hl{box-shadow:inset 0 -.34em 0 rgba(240,168,181,.34)}
-  .hero .sub{font-size:clamp(1.05rem,2vw,1.18rem); line-height:1.75; color:#e7e2d2; margin:26px 0 0; max-width:28em}
-  .hero .meta{font-size:.95rem; font-weight:600; letter-spacing:.02em; color:#cfe0d2; margin:16px 0 0}
+  .hero h1 .hl{box-shadow:inset 0 -.34em 0 rgba(227,172,118,.85)}
+  .hero .sub{font-size:clamp(1.05rem,2vw,1.18rem); line-height:1.75; color:var(--mint-ink-2); margin:26px 0 0; max-width:28em}
+  .hero .meta{font-size:.95rem; font-weight:600; letter-spacing:.02em; color:var(--mint-ink-2); margin:16px 0 0}
   .hero .meta .meta-item + .meta-item::before{content:"·"; margin:0 .55em; opacity:.7}
   .m-br{display:none}
   @media (max-width:640px){ .m-br{display:inline} }
   .cta-row{display:flex; flex-wrap:wrap; gap:12px; margin-top:40px}
-  .hero-note{margin:16px 0 0; font-size:.95rem; line-height:1.65; color:#cfe0d2}
+  .hero-note{margin:16px 0 0; font-size:.95rem; line-height:1.65; color:var(--mint-ink-2)}
   .btn{display:inline-flex; align-items:center; gap:8px; min-height:52px; padding:12px 26px; border-radius:999px; text-decoration:none; font-weight:800; font-size:1rem; transition:transform .15s ease, background .15s ease}
   .btn:hover{transform:translateY(-1px)}
-  .btn-pink{background:var(--pink); color:#43303a}
+  .btn-pink{background:var(--pink); color:#1c3a32; box-shadow:0 8px 22px rgba(18,63,55,.16)}
   .btn-pink:hover{background:#f6bcc6}
   .btn-ghost{border:1.5px solid rgba(247,242,228,.75); color:#f7f2e4}
   .btn-ghost:hover{background:rgba(247,242,228,.14)}
-  .btn-pine{background:var(--pine-deep); color:#f7f2e4}
-  @media (prefers-color-scheme: dark){ .btn-pine{background:var(--pink); color:#43303a} }
+  .btn-pine{background:var(--mint); color:var(--mint-ink); box-shadow:0 8px 22px rgba(18,63,55,.18)}
   @media (max-width:640px){
     .hero-bg{object-position:82% center; opacity:.38}
-    .hero-shade{background:linear-gradient(180deg, rgba(13,44,36,.94) 0%, rgba(13,44,36,.88) 58%, rgba(13,44,36,.68) 100%)}
+    .hero-shade{background:linear-gradient(180deg, rgba(105,197,182,.96) 0%, rgba(105,197,182,.92) 58%, rgba(105,197,182,.72) 100%)}
     .hero-inner{padding:52px 0 56px}
     .hero .who{font-size:.9rem; margin-bottom:18px}
     .hero h1{font-size:1.95rem; line-height:1.4}
     .hero .sub{font-size:1.02rem; line-height:1.72; margin-top:20px}
     .hero .meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; font-size:.88rem; letter-spacing:0}
-    .hero .meta .meta-item{border:1px solid rgba(207,224,210,.45); border-radius:999px; padding:5px 12px; line-height:1.5}
+    .hero .meta .meta-item{border:1px solid rgba(18,63,55,.36); border-radius:999px; padding:5px 12px; line-height:1.5}
     .hero .meta .meta-item + .meta-item::before{display:none}
     .cta-row{margin-top:30px; gap:10px}
     .cta-row .btn{flex:1 1 0; justify-content:center; padding-inline:12px; min-height:54px}
@@ -227,7 +220,6 @@
   .history-summary-text strong{font-size:1.18rem; letter-spacing:-.01em; color:var(--ink)}
   .history-summary-text small{font-size:.93rem; font-weight:600; line-height:1.55; color:var(--muted)}
   .history-action{display:flex; align-items:center; gap:10px; flex:none; font-weight:800; font-size:.95rem; color:var(--pine)}
-  @media (prefers-color-scheme: dark){ .history-action{color:var(--pink)} }
   .history-action .when-open{display:none}
   details.history[open] .history-action .when-open{display:inline}
   details.history[open] .history-action .when-closed{display:none}
@@ -278,7 +270,6 @@
   .super-grid p{margin:0 0 14px}
   .super-message{background:var(--pine-soft); border-radius:16px; padding:20px 22px; margin:22px 0 16px}
   .super-message .msg-label{display:block; font-weight:800; font-size:.92rem; color:var(--pine); margin-bottom:8px}
-  @media (prefers-color-scheme: dark){ .super-message .msg-label{color:var(--pink)} }
   .super-quote{font-size:1rem; line-height:1.78; margin:0}
   .super-grid .fact-list{margin-top:0}
   .super-grid .fact-list b{min-width:112px}
@@ -346,12 +337,12 @@
   @media (max-width:640px){ details .answer{padding-right:4px} }
 
   /* closing + footer */
-  .closing{background:var(--pine-deep); color:#f4efe2; text-align:center}
+  .closing{background:var(--mint); color:var(--mint-ink); text-align:center}
   .closing .big{font-size:clamp(1.5rem,3.6vw,2.2rem); font-weight:800; line-height:1.55; letter-spacing:-.015em; margin:0 auto 18px; max-width:26em}
-  .closing p{color:#c4d4c7; margin:0 auto 32px; max-width:38em}
-  footer{background:var(--pine-deep); color:#a9bcb1; border-top:1px solid rgba(244,239,226,.18); padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
+  .closing p{color:var(--mint-ink-2); margin:0 auto 32px; max-width:38em}
+  footer{background:var(--mint-deep); color:var(--mint-ink); border-top:1px solid rgba(18,63,55,.22); padding:34px 0 calc(34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)))}
   .foot{display:flex; flex-wrap:wrap; gap:10px 28px; justify-content:space-between; font-size:.92rem}
-  .foot b{color:#f4efe2}
+  .foot b{color:#0c332c}
 
   /* email address: copy button + selectable text (mail-app links and the
      clipboard API are blocked in some in-app browsers, so the address itself
@@ -433,6 +424,11 @@
   /* Content is visible by default; no scroll-hidden state. */
   .reveal{opacity:1}
 
+
+  /* ---------- 프리의 심리학 민트 보정 ---------- */
+  .btn-pine:hover{background:var(--mint-hi)}
+  .btn-pink:hover{background:#eabb8d}
+  .step .step-num{color:#a86e37}
 
   /* ---------- philosophy (maumjium) ---------- */
   .philosophy{padding-top:0}
