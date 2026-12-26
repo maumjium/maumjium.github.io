@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="theme-color" content="#3d7d68" />
+<meta name="theme-color" content="#69c5b6" />
 <title>마음지음 심리상담센터 | 링크 모아보기</title>
 <meta name="description" content="마음지음 심리상담센터 — 상담 신청, 홈페이지, 블로그, 인스타그램, 심리독서모임 링크 모아보기" />
 <meta property="og:type" content="website" />
@@ -25,8 +25,8 @@
     --forest:#3d7d68; --forest-mid:#356f5e; --forest-deep:#2f6b58;
     --lime:#c5d898; --lime-soft:#cfe0a6;
     --ink:#183a2f; --ink-strong:#1d3c2e;
-    --paper-ink:#f3faf6; --paper-ink-2:#e2f0e9;
-    --line-soft:rgba(243,250,246,.2);
+    --paper-ink:#103b33; --paper-ink-2:#123f36;
+    --line-soft:rgba(16,59,51,.22);
     --sans:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
     --serif:"Gowun Batang", "Nanum Myeongjo", serif;
   }
@@ -36,10 +36,10 @@
     margin:0; min-height:100vh; min-height:100dvh;
     color:var(--paper-ink); font-family:var(--sans);
     line-height:1.6; word-break:keep-all; overflow-wrap:break-word;
-    background-color:var(--forest-deep);
+    background-color:#69c5b6;
     background-image:
-      radial-gradient(110% 55% at 50% -8%, rgba(122,168,148,.5) 0%, rgba(70,134,115,0) 62%),
-      linear-gradient(180deg, var(--forest) 0%, var(--forest-mid) 52%, var(--forest-deep) 100%);
+      radial-gradient(110% 55% at 50% -8%, rgba(255,255,255,.26) 0%, rgba(255,255,255,0) 62%),
+      linear-gradient(180deg, #69c5b6 0%, #5cbcad 52%, #52b2a3 100%);
     background-attachment:fixed;
     overflow-x:clip;
     display:flex; justify-content:center;
@@ -61,7 +61,7 @@
     width:96px; height:96px; border-radius:50%;
     padding:4px; background:#fdfbf5;
     border:2px solid var(--lime);
-    box-shadow:0 10px 26px rgba(15,45,37,.28), 0 0 0 6px rgba(243,250,246,.08);
+    box-shadow:0 10px 26px rgba(15,60,51,.26), 0 0 0 6px rgba(255,255,255,.28);
   }
   .avatar img{width:100%; height:100%; border-radius:50%; object-fit:cover; background:#fdfbf5}
   .profile h1{
@@ -78,10 +78,10 @@
   .intro .line{display:block}
   .intro a{
     color:var(--paper-ink); text-decoration:underline;
-    text-decoration-color:rgba(243,250,246,.45); text-underline-offset:3px;
+    text-decoration-color:rgba(16,59,51,.45); text-underline-offset:3px;
     border-radius:4px;
   }
-  .intro a:hover{text-decoration-color:var(--lime)}
+  .intro a:hover{text-decoration-color:#103b33}
 
   /* link cards */
   .links{
@@ -205,20 +205,20 @@
     display:inline-flex; align-items:center; justify-content:center;
     min-height:44px; padding:9px 8px;
     border-radius:999px;
-    border:1px solid rgba(243,250,246,.24);
-    background:rgba(243,250,246,.08);
+    border:1px solid rgba(16,59,51,.26);
+    background:rgba(255,255,255,.6);
     color:var(--paper-ink); text-decoration:none;
     font-size:.81rem; font-weight:600; letter-spacing:-.005em; white-space:nowrap;
     transition:background-color .16s ease, border-color .16s ease, transform .16s ease;
     -webkit-tap-highlight-color:transparent;
   }
   @media (hover:hover){
-    .contact a:hover{background:rgba(243,250,246,.16); border-color:rgba(243,250,246,.4)}
+    .contact a:hover{background:rgba(255,255,255,.85); border-color:rgba(16,59,51,.45)}
   }
   .contact a:active{transform:scale(.985)}
   .copy{
     margin-top:16px; font-size:.73rem; letter-spacing:.03em;
-    color:rgba(243,250,246,.55);
+    color:var(--paper-ink);
   }
 
   @media (max-width:359px){
