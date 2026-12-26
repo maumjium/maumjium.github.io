@@ -148,7 +148,7 @@
   }
   .card:active{transform:translateY(0) scale(.993)}
 
-  /* 프리의 책 — 2-column cover cards */
+  /* 프리의 책 — single centered cover card */
   .books{margin-top:28px}
   .books-title{
     margin:0 0 14px; text-align:center;
@@ -156,10 +156,10 @@
     color:var(--paper-ink);
   }
   .book-grid{
-    display:grid; grid-template-columns:1fr 1fr; gap:12px;
+    display:flex; justify-content:center; gap:12px;
   }
   .book-card{
-    display:flex; flex-direction:column; min-width:0;
+    display:flex; flex-direction:column; min-width:0; width:100%; max-width:220px;
     background:#ffffff; color:var(--ink);
     border-radius:14px; overflow:hidden;
     text-decoration:none;
@@ -181,7 +181,6 @@
     font-size:13.5px; font-weight:700; line-height:1.38; letter-spacing:-.02em;
     color:var(--ink);
   }
-  .book-card .btitle--long{font-size:13px}
   .book-card .bmeta{
     font-size:11.5px; font-weight:500; line-height:1.45; letter-spacing:.005em;
     color:#527266;
@@ -226,10 +225,8 @@
     .page{padding-left:14px; padding-right:14px}
     .card{grid-template-columns:46px 1fr 24px; column-gap:10px; padding-right:6px}
     .card .title{font-size:.9rem}
-    .book-grid{gap:10px}
     .book-card .cap{padding:10px 7px 11px}
     .book-card .btitle{font-size:12.5px}
-    .book-card .btitle--long{font-size:12px}
     .book-card .bmeta{font-size:11px}
     .contact a{font-size:.75rem; padding-inline:5px}
   }
@@ -308,13 +305,6 @@
         <span class="cap">
           <span class="btitle">가만히 곁에</span>
           <span class="bmeta">그림책 · 출간 예정</span>
-        </span>
-      </a>
-      <a class="book-card" href="https://maumjium.github.io/#reading" target="_blank" rel="noopener">
-        <img class="cover" src="cover-why01.webp" alt="심리에세이 《나는 왜 자꾸 미루는 걸까》 표지" width="480" height="640" loading="lazy" decoding="async" />
-        <span class="cap">
-          <span class="btitle btitle--long">나는 왜 자꾸 미루는 걸까</span>
-          <span class="bmeta">심리에세이 · 출간 예정</span>
         </span>
       </a>
     </div>
