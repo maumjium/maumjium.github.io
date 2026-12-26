@@ -452,10 +452,30 @@
 
   /* ---------- 마음지음 커뮤니티 (maumjium) ---------- */
   #reading{scroll-margin-top:64px}
-  .reading-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  .reading-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
   .reading-grid .expanding-item{background:var(--paper)}
+  .reading-grid .reading-club{grid-column:1 / -1}
+  .club-books{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:26px; align-items:stretch}
+  .club-book{display:flex; flex-direction:column; align-items:center; text-align:center; background:var(--ivory); border:1.5px solid var(--line); border-radius:18px; padding:26px 22px 24px}
+  .club-cover{position:relative; width:148px; margin:0 0 18px}
+  .club-cover img{display:block; width:100%; height:auto; aspect-ratio:600/870; object-fit:cover; border-radius:8px; background:#fff; box-shadow:0 10px 22px rgba(18,63,55,.20), 0 0 0 1px rgba(20,50,42,.06)}
+  .club-badge{position:absolute; left:50%; bottom:10px; transform:translateX(-50%); background:#fff; color:var(--ink); font-weight:800; font-size:.84rem; letter-spacing:.01em; line-height:1; padding:8px 11px; border-radius:8px; box-shadow:0 2px 7px rgba(13,45,37,.24); white-space:nowrap}
+  .club-info{min-width:0}
+  .club-book .club-title{margin:0; font-size:1.06rem; font-weight:800; line-height:1.45; letter-spacing:-.01em; color:var(--ink)}
+  .club-book .club-author{margin:5px 0 0; font-size:.86rem; font-weight:700; color:var(--sage)}
+  .club-book .club-desc{margin:10px 0 0; font-size:.93rem; line-height:1.7; color:var(--muted); word-break:keep-all}
   @media (max-width:860px){ .reading-grid{grid-template-columns:1fr} }
-  @media (max-width:640px){ #reading{scroll-margin-top:58px} }
+  @media (max-width:640px){
+    #reading{scroll-margin-top:58px}
+    .club-books{grid-template-columns:1fr; gap:12px; margin-top:20px}
+    .club-book{flex-direction:row; align-items:center; text-align:left; gap:16px; padding:16px; border-radius:16px}
+    .club-cover{flex:0 0 84px; width:84px; margin:0}
+    .club-cover img{border-radius:6px; box-shadow:0 5px 13px rgba(18,63,55,.20)}
+    .club-badge{font-size:.66rem; padding:5px 6px; bottom:5px; border-radius:5px; box-shadow:0 1px 4px rgba(13,45,37,.24)}
+    .club-book .club-title{font-size:1rem; line-height:1.4}
+    .club-book .club-author{margin-top:3px; font-size:.8rem}
+    .club-book .club-desc{margin-top:6px; font-size:.88rem; line-height:1.6}
+  }
 
   /* ---------- counselor quote / keys (maumjium) ---------- */
   .profile-quote{background:var(--pine-soft); border-radius:16px; padding:18px 22px; margin:0 0 18px; font-family:var(--serif); font-size:1.08rem; line-height:1.8; color:var(--ink)}
@@ -731,9 +751,44 @@
         <p>책과 글, 이야기로 마음을 함께 나누는 공간입니다. 일정은 정해지는 대로 안내드립니다.</p>
       </div>
       <div class="reading-grid">
-        <article class="expanding-item">
+        <article class="expanding-item reading-club">
           <h4>심리독서모임</h4>
-          <p>게슈탈트 심리치료 대가 김정규 교수님의 저서 《이해받는다는 것은 오해이다》, 《나의 무가치함과 싸우고 있다》《뉴런하우스》, 《우리는 모두 내 안의 누군가와 싸우고 있다》로 한 달에 한 번, 일요일에 함께 읽고 이야기를 나눕니다. 세부 일정은 정해지는 대로 안내드립니다.</p>
+          <p>게슈탈트 심리치료 대가 김정규 교수님의 저서 3권으로 한 달에 한 번, 일요일에 함께 읽고 이야기를 나눕니다. 세부 일정은 정해지는 대로 안내드립니다.</p>
+          <div class="club-books">
+            <div class="club-book">
+              <div class="club-cover">
+                <img src="assets/reading/book-1.webp" alt="《뉴런하우스》 책 표지" width="148" height="215" loading="lazy" />
+                <span class="club-badge">1회차</span>
+              </div>
+              <div class="club-info">
+                <h5 class="club-title">《뉴런하우스》</h5>
+                <p class="club-author">김정규</p>
+                <p class="club-desc">베를린에서 돌아온 심리치료사 영민이 작은 셰어하우스 ‘뉴런하우스’에서 여덟 사람과 함께 상처를 들여다보고 치유해 가는 심리치료 소설입니다.</p>
+              </div>
+            </div>
+            <div class="club-book">
+              <div class="club-cover">
+                <img src="assets/reading/book-2.webp" alt="《이해받는 것은 모욕이다》 책 표지" width="148" height="215" loading="lazy" />
+                <span class="club-badge">2회차</span>
+              </div>
+              <div class="club-info">
+                <h5 class="club-title">《이해받는 것은 모욕이다》</h5>
+                <p class="club-author">김정규</p>
+                <p class="club-desc">니체의 ‘이해받는다는 것은 하나의 모욕이다’에서 시작해 관계의 심리를 게슈탈트로 풀어낸, 깊은 내면의 ‘나’를 만나는 심리상담 책입니다.</p>
+              </div>
+            </div>
+            <div class="club-book">
+              <div class="club-cover">
+                <img src="assets/reading/book-3.webp" alt="《우리는 모두 내 안의 누군가와 싸우고 있다》 책 표지" width="148" height="215" loading="lazy" />
+                <span class="club-badge">3회차</span>
+              </div>
+              <div class="club-info">
+                <h5 class="club-title">《우리는 모두 내 안의 누군가와 싸우고 있다》</h5>
+                <p class="club-author">김정규</p>
+                <p class="club-desc">명령하고 평가하는 ‘상전’과 그 목소리에 맞서는 ‘하인’의 싸움을 알아차리고, 자신과 화해하도록 이끄는 40년 상담의 심리학 책입니다.</p>
+              </div>
+            </div>
+          </div>
         </article>
         <article class="expanding-item">
           <h4>책으로 만나는 마음</h4>
