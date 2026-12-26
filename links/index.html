@@ -4,302 +4,190 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<meta name="theme-color" content="#69c5b6" />
+<meta name="theme-color" content="#f7f4ee" />
 <title>마음지음 심리상담센터 | 링크 모아보기</title>
-<meta name="description" content="마음지음 심리상담센터 — 상담 신청, 홈페이지, 블로그, 인스타그램, 심리독서모임 링크 모아보기" />
+<meta name="description" content="마음지음 심리상담센터 — 홈페이지, 블로그, 심리독서모임, 1:1 상담 신청, 그림책 《가만히 곁에》 링크 모아보기" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:site_name" content="마음지음 심리상담센터" />
 <meta property="og:title" content="마음지음 심리상담센터 | 링크 모아보기" />
-<meta property="og:description" content="마음지음 심리상담센터 — 상담 신청, 홈페이지, 블로그, 인스타그램, 심리독서모임 링크 모아보기" />
+<meta property="og:description" content="마음지음 심리상담센터 — 홈페이지, 블로그, 심리독서모임, 1:1 상담 신청, 그림책 《가만히 곁에》 링크 모아보기" />
 <meta property="og:url" content="https://maumjium.github.io/links/" />
 <meta property="og:image" content="https://maumjium.github.io/logo.png" />
 <meta name="twitter:card" content="summary" />
 <link rel="icon" href="../logo.png" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
 <style>
-  :root{
-    --forest:#3d7d68; --forest-mid:#356f5e; --forest-deep:#2f6b58;
-    --lime:#c5d898; --lime-soft:#cfe0a6;
-    --ink:#183a2f; --ink-strong:#1d3c2e;
-    --paper-ink:#103b33; --paper-ink-2:#123f36;
-    --line-soft:rgba(16,59,51,.22);
-    --sans:"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-    --serif:"Gowun Batang", "Nanum Myeongjo", serif;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%; text-size-adjust:100%}
-  body{
-    margin:0; min-height:100vh; min-height:100dvh;
-    color:var(--paper-ink); font-family:var(--sans);
-    line-height:1.6; word-break:keep-all; overflow-wrap:break-word;
-    background-color:#69c5b6;
-    background-image:
-      radial-gradient(110% 55% at 50% -8%, rgba(255,255,255,.26) 0%, rgba(255,255,255,0) 62%),
-      linear-gradient(180deg, #69c5b6 0%, #5cbcad 52%, #52b2a3 100%);
-    overflow-x:clip;
-    display:flex; justify-content:center;
-  }
-  a{color:inherit}
-  a:focus-visible{outline:3px solid var(--lime); outline-offset:3px}
-  img{display:block; max-width:100%}
-  h1,p{margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;
+  background:#f7f4ee;
+  color:#262925;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+  min-height:100vh;
+}
 
-  .page{
-    width:100%; max-width:440px;
-    padding:28px 18px 40px;
-    padding-bottom:calc(40px + env(safe-area-inset-bottom, 0px));
-  }
+.wrap{
+  position:relative;z-index:1;
+  max-width:440px;margin:0 auto;
+  padding:42px 20px 36px;
+}
+.profile{text-align:center;margin-bottom:26px;}
+.avatar{
+  width:88px;height:88px;border-radius:50%;
+  background:#ffffff;
+  border:1px solid #e2dbce;
+  box-shadow:0 4px 14px rgba(0,0,0,0.06);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 14px;overflow:hidden;
+  padding:6px;
+}
+.avatar img{width:100%;height:100%;object-fit:contain;display:block;}
+.name{font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#262925;margin-bottom:6px;}
+.bio{font-size:13.5px;line-height:1.58;color:#6c6a62;word-break:keep-all;}
+.icon-row{
+  display:flex;justify-content:center;gap:10px;margin-top:14px;
+}
+.icon-btn{
+  width:38px;height:38px;border-radius:50%;
+  background:#fffdf9;border:1px solid #e2dbce;color:#3a3d38;
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;
+  transition:transform .16s ease, box-shadow .16s ease, background-color .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.links{display:flex;flex-direction:column;gap:11px;}
+.card{
+  display:flex;align-items:center;gap:12px;
+  background:#fffdf9;border:1px solid #e7e1d5;
+  box-shadow:0 2px 6px rgba(38,41,37,0.04);
+  border-radius:14px;
+  padding:9px 14px 9px 10px;
+  min-height:64px;
+  text-decoration:none;color:#262925;
+  transition:transform .16s ease, box-shadow .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.thumb{
+  width:46px;height:46px;border-radius:10px;
+  overflow:hidden;flex-shrink:0;
+  background:#f4f4f2;
+  display:flex;align-items:center;justify-content:center;
+}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.thumb.logo-pad{padding:4px;background:#faf9f5;}
+.thumb.logo-pad img{object-fit:contain;}
+.thumb.face img{object-position:center 20%;}
+.title{
+  flex:1;text-align:center;
+  font-size:14.5px;font-weight:600;letter-spacing:-0.01em;
+  line-height:1.3;
+}
+.arrow{
+  width:22px;text-align:center;font-size:14px;color:#6c6a62;flex-shrink:0;opacity:.7;
+}
+.card.cta{
+  background:#2e5e4e;border:1px solid #2e5e4e;color:#fffdf9;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+.card.cta .arrow{color:#fffdf9;opacity:.85;}
+.book-sec{margin-top:30px;}
+.sec-title{
+  text-align:center;font-size:14px;font-weight:700;
+  letter-spacing:-0.01em;color:#262925;
+  margin-bottom:12px;
+}
+.book-wrap{display:flex;justify-content:center;}
+.book-card{
+  width:196px;background:#fffdf9;border:1px solid #e7e1d5;
+  border-radius:16px;overflow:hidden;
+  box-shadow:0 2px 6px rgba(38,41,37,0.04);
+  text-decoration:none;color:#262925;
+  transition:transform .16s ease, box-shadow .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.book-card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;}
+.book-cap{padding:11px 10px 12px;text-align:center;}
+.book-cap b{display:block;font-size:13.5px;font-weight:700;margin-bottom:3px;}
+.book-cap span{font-size:11.5px;color:#6c6a62;}
+.foot{
+  margin-top:28px;padding-top:16px;
+  border-top:1px solid #e5dfd3;
+  text-align:center;font-size:11.5px;color:#858278;
+}
 
-  /* profile header */
-  .profile{display:flex; flex-direction:column; align-items:center; text-align:center}
-  .avatar{
-    width:96px; height:96px; border-radius:50%;
-    padding:4px; background:#fdfbf5;
-    border:2px solid var(--lime);
-    box-shadow:0 10px 26px rgba(15,60,51,.26), 0 0 0 6px rgba(255,255,255,.28);
-  }
-  .avatar img{width:100%; height:100%; border-radius:50%; object-fit:cover; background:#fdfbf5}
-  .profile h1{
-    margin-top:16px;
-    font-family:var(--serif); font-weight:700;
-    font-size:1.56rem; line-height:1.35; letter-spacing:-.01em;
-    color:var(--paper-ink); text-wrap:balance;
-  }
-  .intro{
-    margin-top:10px;
-    font-size:.87rem; font-weight:500; line-height:1.72; letter-spacing:.005em;
-    color:var(--paper-ink-2);
-  }
-  .intro .line{display:block}
-  .intro a{
-    color:var(--paper-ink); text-decoration:underline;
-    text-decoration-color:rgba(16,59,51,.45); text-underline-offset:3px;
-    border-radius:4px;
-  }
-  .intro a:hover{text-decoration-color:#103b33}
-
-  /* link cards */
-  .links{
-    display:flex; flex-direction:column; gap:12px;
-    margin-top:26px;
-  }
-  .card{
-    display:grid; grid-template-columns:46px 1fr 28px; align-items:center; column-gap:12px;
-    min-height:66px; padding:10px 8px 10px 10px;
-    border-radius:14px;
-    background:#ffffff; color:var(--ink);
-    text-decoration:none;
-    border:1px solid rgba(24,58,47,.06);
-    box-shadow:0 1px 2px rgba(12,38,31,.14), 0 6px 16px rgba(12,38,31,.16);
-    transition:transform .16s ease, box-shadow .16s ease, background-color .16s ease;
-    -webkit-tap-highlight-color:transparent;
-  }
-  .thumb{
-    position:relative;
-    width:46px; height:46px; border-radius:10px; overflow:hidden;
-    display:grid; place-items:center; flex:none;
-    background:#f1f7f4;
-  }
-  .thumb::after{
-    content:""; position:absolute; inset:0; border-radius:10px;
-    box-shadow:inset 0 0 0 1px rgba(24,58,47,.10); pointer-events:none;
-  }
-  .thumb img{width:100%; height:100%; object-fit:cover}
-  .thumb--counselor img{object-position:center 20%}
-  .thumb--logo{background:#fdfbf5}
-  .thumb--logo img{object-fit:contain}
-  .thumb--badge svg{width:22px; height:22px; display:block}
-  .thumb--forest{background:#3d7d68; color:#ffffff}
-  .thumb--lime{background:#c5d898; color:#1d3c2e}
-  .thumb--cream{background:#f1f7f4; color:#1d3c2e}
-  .card .title{
-    min-width:0;
-    font-size:.95rem; font-weight:700; line-height:1.38; letter-spacing:-.02em;
-    color:var(--ink);
-  }
-  .go{
-    width:28px; height:28px; display:grid; place-items:center;
-    color:#9aa9a2;
-  }
-  .go svg{width:14px; height:14px; display:block}
-
-  .card--primary{
-    background:linear-gradient(180deg, var(--lime-soft) 0%, var(--lime) 60%, #bdd293 100%);
-    color:var(--ink-strong);
-    border-color:rgba(29,60,46,.14);
-    box-shadow:0 2px 3px rgba(12,38,31,.16), 0 10px 22px rgba(12,38,31,.24);
-  }
-  .card--primary .title{color:var(--ink-strong)}
-  .card--primary .go{color:rgba(29,60,46,.66)}
-
-  @media (hover:hover){
-    .card:hover{
-      transform:translateY(-1.5px);
-      box-shadow:0 2px 4px rgba(12,38,31,.14), 0 12px 24px rgba(12,38,31,.22);
-    }
-    .card:hover .go{color:#1c5a50}
-    .card--primary:hover{background:linear-gradient(180deg, #d8e7b3 0%, #cde0a2 60%, #c3d798 100%)}
-    .card--primary:hover .go{color:var(--ink-strong)}
-  }
-  .card:active{transform:translateY(0) scale(.993)}
-
-  /* 프리의 책 — single centered cover card */
-  .books{margin-top:28px}
-  .books-title{
-    margin:0 0 14px; text-align:center;
-    font-size:15px; font-weight:700; line-height:1.4; letter-spacing:.08em;
-    color:var(--paper-ink);
-  }
-  .book-grid{
-    display:flex; justify-content:center; gap:12px;
-  }
-  .book-card{
-    display:flex; flex-direction:column; min-width:0; width:100%; max-width:220px;
-    background:#ffffff; color:var(--ink);
-    border-radius:14px; overflow:hidden;
-    text-decoration:none;
-    border:1px solid rgba(24,58,47,.06);
-    box-shadow:0 1px 2px rgba(12,38,31,.14), 0 6px 16px rgba(12,38,31,.16);
-    transition:transform .16s ease, box-shadow .16s ease;
-    -webkit-tap-highlight-color:transparent;
-  }
-  .book-card .cover{
-    width:100%; height:auto; aspect-ratio:3 / 4; object-fit:cover; object-position:center;
-    display:block; background:#f1f7f4;
-  }
-  .book-card .cap{
-    flex:1 1 auto;
-    display:flex; flex-direction:column; justify-content:center; gap:3px;
-    padding:11px 10px 12px; text-align:center;
-  }
-  .book-card .btitle{
-    font-size:13.5px; font-weight:700; line-height:1.38; letter-spacing:-.02em;
-    color:var(--ink);
-  }
-  .book-card .bmeta{
-    font-size:11.5px; font-weight:500; line-height:1.45; letter-spacing:.005em;
-    color:#527266;
-  }
-  @media (hover:hover){
-    .book-card:hover{
-      transform:translateY(-2px);
-      box-shadow:0 3px 6px rgba(12,38,31,.14), 0 14px 26px rgba(12,38,31,.24);
-    }
-  }
-  .book-card:active{transform:translateY(0) scale(.988)}
-
-  /* footer */
-  .foot{
-    margin-top:28px; padding-top:22px;
-    border-top:1px solid var(--line-soft);
-    text-align:center;
-  }
-  .contact{display:flex; gap:9px; justify-content:center}
-  .contact a{
-    flex:1 1 0; min-width:0;
-    display:inline-flex; align-items:center; justify-content:center;
-    min-height:44px; padding:9px 8px;
-    border-radius:999px;
-    border:1px solid rgba(16,59,51,.26);
-    background:rgba(255,255,255,.6);
-    color:var(--paper-ink); text-decoration:none;
-    font-size:.81rem; font-weight:600; letter-spacing:-.005em; white-space:nowrap;
-    transition:background-color .16s ease, border-color .16s ease, transform .16s ease;
-    -webkit-tap-highlight-color:transparent;
-  }
-  @media (hover:hover){
-    .contact a:hover{background:rgba(255,255,255,.85); border-color:rgba(16,59,51,.45)}
-  }
-  .contact a:active{transform:scale(.985)}
-  .copy{
-    margin-top:16px; font-size:.73rem; letter-spacing:.03em;
-    color:var(--paper-ink);
-  }
-
-  @media (max-width:359px){
-    .page{padding-left:14px; padding-right:14px}
-    .card{grid-template-columns:46px 1fr 24px; column-gap:10px; padding-right:6px}
-    .card .title{font-size:.9rem}
-    .book-card .cap{padding:10px 7px 11px}
-    .book-card .btitle{font-size:12.5px}
-    .book-card .bmeta{font-size:11px}
-    .contact a{font-size:.75rem; padding-inline:5px}
-  }
-  @media (min-width:600px){
-    .page{padding-top:44px; padding-bottom:56px}
-  }
-  @media (prefers-reduced-motion: reduce){
-    *{transition:none!important; animation:none!important}
-  }
+a:focus-visible{outline:2px solid #2e5e4e; outline-offset:2px;}
+@media (hover:hover){
+  .card:hover{transform:translateY(-2px); box-shadow:0 6px 16px rgba(38,41,37,0.10);}
+  .card.cta:hover{box-shadow:0 8px 18px rgba(46,94,78,0.24);}
+  .icon-btn:hover{transform:translateY(-2px); box-shadow:0 4px 10px rgba(38,41,37,0.08); background:#ffffff;}
+  .book-card:hover{transform:translateY(-2px); box-shadow:0 8px 18px rgba(38,41,37,0.10);}
+}
+.card:active{transform:translateY(0) scale(.992);}
+.icon-btn:active{transform:translateY(0) scale(.96);}
+.book-card:active{transform:translateY(0) scale(.99);}
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;}
+}
 </style>
 </head>
 <body>
-<main class="page">
+
+<main class="wrap">
   <header class="profile">
-    <div class="avatar">
-      <img src="../logo.png" alt="마음지음 심리상담센터 로고" width="84" height="84" />
+    <div class="avatar"><img src="../logo.png" alt="마음지음 심리상담센터 로고" /></div>
+    <h1 class="name">마음지음 심리상담센터</h1>
+    <p class="bio">지금 여기의 알아차림에서 변화가 시작됩니다.<br>대면(한성대역 인근) · 온라인(Google Meet) · 사전 예약제</p>
+    <div class="icon-row">
+      <a class="icon-btn" href="tel:01022757573" aria-label="전화">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a class="icon-btn" href="mailto:maumjium@gmail.com" aria-label="이메일">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
     </div>
-    <h1>마음지음 심리상담센터</h1>
-    <p class="intro">
-      <span class="line">지금 여기의 알아차림에서 변화가 시작됩니다.</span>
-      <span class="line">대면(한성대역 인근) · 온라인(Google Meet) · 사전 예약제</span>
-      <span class="line">문의: <a href="mailto:maumjium@gmail.com">maumjium@gmail.com</a></span>
-    </p>
   </header>
 
-  <nav class="links" aria-label="마음지음 링크 모음">
+  <section class="links">
     <a class="card" href="https://maumjium.github.io/" target="_blank" rel="noopener">
-      <span class="thumb thumb--logo"><img src="../logo.png" alt="" width="46" height="46" loading="eager" /></span>
+      <span class="thumb logo-pad"><img src="../logo.png" alt="" /></span>
       <span class="title">홈페이지 · 센터 소개 및 상담 안내</span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></svg></span>
+      <span class="arrow" aria-hidden="true">›</span>
     </a>
-
     <a class="card" href="https://blog.naver.com/jiummind" target="_blank" rel="noopener">
-      <span class="thumb thumb--counselor"><img src="../counselor.webp" alt="" width="46" height="46" loading="eager" /></span>
+      <span class="thumb face"><img src="../counselor.webp" alt="" /></span>
       <span class="title">네이버 블로그 · 프리의 심리학 서재</span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></svg></span>
+      <span class="arrow" aria-hidden="true">›</span>
     </a>
-
     <a class="card" href="https://maumjium.github.io/#reading" target="_blank" rel="noopener">
-      <span class="thumb thumb--badge thumb--cream" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 4.8H9a3 3 0 0 1 3 3V20a2.6 2.6 0 0 0-2.6-2.5H2.5z"/><path d="M21.5 4.8H15a3 3 0 0 0-3 3V20a2.6 2.6 0 0 1 2.6-2.5h6.9z"/></svg>
+      <span class="thumb">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#262925" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
       </span>
       <span class="title">심리독서모임 안내</span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></svg></span>
+      <span class="arrow" aria-hidden="true">›</span>
     </a>
-
-    <a class="card card--primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener">
-      <span class="thumb"><img src="../counseling-arch.webp" alt="" width="46" height="46" loading="eager" /></span>
+    <a class="card cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdGl9fYGyMz4uXmxbS9UYNWCSZLG7fxsH_W_ClzEYdOiGlVJA/viewform" target="_blank" rel="noopener">
+      <span class="thumb"><img src="../counseling-arch.webp" alt="" /></span>
       <span class="title">1:1 심리상담 신청하기</span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></svg></span>
+      <span class="arrow" aria-hidden="true">›</span>
     </a>
+  </section>
 
-  </nav>
-
-  <section class="books" aria-labelledby="books-title">
-    <h2 class="books-title" id="books-title">프리의 책</h2>
-    <div class="book-grid">
+  <section class="book-sec">
+    <h2 class="sec-title">프리의 책</h2>
+    <div class="book-wrap">
       <a class="book-card" href="https://maumjium.github.io/#reading" target="_blank" rel="noopener">
-        <img class="cover" src="cover-side.webp" alt="그림책 《가만히 곁에》 표지" width="480" height="640" loading="lazy" decoding="async" />
-        <span class="cap">
-          <span class="btitle">가만히 곁에</span>
-          <span class="bmeta">그림책 · 출간 예정</span>
-        </span>
+        <img src="cover-side.webp" alt="그림책 《가만히 곁에》 표지" />
+        <div class="book-cap">
+          <b>가만히 곁에</b>
+          <span>그림책 · 출간 예정</span>
+        </div>
       </a>
     </div>
   </section>
 
-  <footer class="foot">
-    <div class="contact">
-      <a href="tel:01022757573" aria-label="전화 걸기 010 2275 7573">010 2275 7573</a>
-      <a href="mailto:maumjium@gmail.com" aria-label="이메일 보내기 maumjium@gmail.com">maumjium@gmail.com</a>
-    </div>
-    <p class="copy">© 마음지음 심리상담센터</p>
-  </footer>
+  <footer class="foot">© 마음지음 심리상담센터</footer>
 </main>
 </body>
 </html>
