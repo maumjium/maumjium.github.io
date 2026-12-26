@@ -452,9 +452,8 @@
 
   /* ---------- 마음지음 커뮤니티 (maumjium) ---------- */
   #reading{scroll-margin-top:64px}
-  .reading-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
+  .reading-grid{display:grid; grid-template-columns:1fr; gap:18px}
   .reading-grid .expanding-item{background:var(--paper)}
-  .reading-grid .reading-club{grid-column:1 / -1}
   .club-books{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:26px; align-items:stretch}
   .club-book{display:flex; flex-direction:column; align-items:center; text-align:center; background:var(--ivory); border:1.5px solid var(--line); border-radius:18px; padding:26px 22px 24px}
   .club-cover{position:relative; width:148px; margin:0 0 18px}
@@ -464,7 +463,6 @@
   .club-book .club-title{margin:0; font-size:1.06rem; font-weight:800; line-height:1.45; letter-spacing:-.01em; color:var(--ink)}
   .club-book .club-author{margin:5px 0 0; font-size:.86rem; font-weight:700; color:var(--sage)}
   .club-book .club-desc{margin:10px 0 0; font-size:.93rem; line-height:1.7; color:var(--muted); word-break:keep-all}
-  @media (max-width:860px){ .reading-grid{grid-template-columns:1fr} }
   @media (max-width:640px){
     #reading{scroll-margin-top:58px}
     .club-books{grid-template-columns:1fr; gap:12px; margin-top:20px}
@@ -794,10 +792,6 @@
           <h4>책으로 만나는 마음</h4>
           <p>그림책 《가만히 곁에》 — 무거운 하루를 안고 돌아온 엄마 곁에, 사람 말을 할 줄 모르는 강아지 뭉치가 아무것도 묻지 않고 가만히 앉아 있는 이야기입니다. “나는 말없이 엄마 곁에 있을 테니까요.” 뭉치가 전하는 위로와 공감, 전자책 출간을 앞두고 있습니다.</p>
           <p style="margin-top:10px;font-size:13.5px;color:var(--muted);">구매 링크 · 출간 후 안내 예정</p>
-        </article>
-        <article class="expanding-item">
-          <h4>채널로 만나는 마음</h4>
-          <p>인스타그램 <a class="ig-link" href="https://www.instagram.com/maumjium_official/" target="_blank" rel="noopener">@maumjium_official</a> · <a class="ig-link" href="https://www.instagram.com/counselor_free/" target="_blank" rel="noopener">@counselor_free</a>와 블로그 <a class="ig-link" href="https://blog.naver.com/jiummind" target="_blank" rel="noopener" style="white-space:nowrap">‘프리의 심리학 서재’</a>에서 만나요.</p>
         </article>
       </div>
     </div>
